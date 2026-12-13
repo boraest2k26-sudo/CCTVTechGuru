@@ -1,0 +1,2 @@
+import { SiteHeader } from "@/components/SiteHeader";
+export default function AboutPage(){return <main><SiteHeader/><section style={{padding:"70px 0",background:"#F3EFE5"}}><div className="container about-copy"><div className="badge">ABOUT US</div><h1>Trust in every technical connection.</h1><p>CCTV Tech Guru is a technology marketplace built to connect Indian customers, verified professionals, employers and skilled job seekers in a transparent and practical environment.</p></div></section></main>}
